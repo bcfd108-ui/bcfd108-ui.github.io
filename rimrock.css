@@ -965,3 +965,30 @@ p {
   font:1.22rem/1.5 var(--serif);
 }
 
+
+
+/* Rimrock photo-led review · Phase One */
+.photo-hero {margin: clamp(20px,4vw,54px) auto 0;}
+.photo-hero > img,.phase-tile img,.page-lead-art img {display:block;width:100%;height:auto;border-radius:4px;}
+.photo-hero-copy {max-width:70ch;padding:clamp(18px,3vw,38px) 0 12px;}
+.photo-hero-copy h1 {font-size:clamp(2.3rem,6vw,5.3rem);line-height:1.02;margin:.15em 0 .28em;}
+.photo-hero-copy p:not(.eyebrow) {max-width:62ch;margin:.5rem 0;}
+.photo-hero-copy .actions {margin-top:18px;}
+.phase-gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin:28px auto 45px;}
+.phase-tile,.phase-link {min-width:0;}
+.phase-tile h2,.phase-link h2 {margin:.45rem 0 .25rem;font-size:clamp(1.35rem,3vw,2.1rem);line-height:1.14;}
+.phase-tile p,.phase-link p {margin:0;max-width:58ch;}
+.phase-tile a,.phase-link h2 a {color:inherit;}
+.phase-hotel img {width:auto;max-width:100%;max-height:420px;object-fit:contain;}
+.phase-link {border-top:1px solid currentColor;padding:.65rem 0;}
+.phase-hub {grid-column:1/-1;}
+.phase-hub img {max-width:720px;}
+.page-lead-art {margin:clamp(18px,3vw,42px) auto 0;}
+.page-lead-art img {max-width:880px;}
+.page-lead-art.portrait img {width:auto;max-width:100%;max-height:516px;}
+.page-lead-art img[width="300"],.page-lead-art img[width="262"] {width:auto;max-width:100%;}
+@media(max-width:680px){.phase-gallery{grid-template-columns:1fr}.photo-hero-copy .actions{flex-wrap:wrap}}
+
+.rimrock-contact{border-top:1px solid currentColor;padding:clamp(22px,4vw,44px) 0;margin:28px auto 38px;scroll-margin-top:120px}
+.rimrock-contact p{max-width:58ch}
+.rimrock-contact a{color:inherit;font-weight:650}
