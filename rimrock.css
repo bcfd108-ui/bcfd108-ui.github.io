@@ -999,3 +999,18 @@ p {
 .photo-hero > img {width:100%;max-width:none;height:clamp(420px,72svh,820px);object-fit:cover;object-position:center 46%;border-radius:0;}
 .photo-hero-copy {width:min(var(--wide),92%);max-width:none;margin:0 auto;padding:clamp(20px,3vw,40px) 0 12px;}
 @media(max-width:680px){.photo-hero > img{height:clamp(300px,58svh,520px);object-position:center 44%}}
+
+/* Mobile clipping fix (Dec 17): district rows at ~360px.
+   .route flex children kept their content min-widths, so the right-hand
+   small text pushed past the row. Grid with minmax(0,...) lets both
+   columns shrink and wrap; cards and home-extra get the same guard. */
+@media(max-width:510px){
+  .route{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%);column-gap:.85rem;align-items:center}
+  .route strong,.route small{min-width:0;overflow-wrap:break-word}
+  .route small{max-width:none}
+  .card{grid-template-columns:104px minmax(0,1fr)}
+  .card h3,.card p{min-width:0}
+  .home-extra{grid-template-columns:minmax(0,1fr)}
+  .cards{grid-template-columns:minmax(0,1fr)}
+}
+html,body{overflow-x:clip}
