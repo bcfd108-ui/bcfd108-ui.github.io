@@ -116,10 +116,9 @@ a:focus-visible,summary:focus-visible {
   height:43px;
   display:grid;
   place-items:center;
-  border:1px solid #ccb78d;
-  outline:1px solid #a38960;
-  outline-offset:-4px;
-  color:#e5c999;
+  /* Approved art-03, color-only conform; existing brandmark box and brandword stay. */
+  background:transparent url("/assets/rimrock-medallion-art03.webp") center/contain no-repeat;
+  color:transparent;
   font:italic bold 1.75rem var(--serif);
 }
 
